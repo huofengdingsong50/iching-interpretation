@@ -1,0 +1,17 @@
+name: 排版或图表问题
+description: 提交排版或图表问题，请注明版本并附可复现说明。
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 版本与位置
+      description: 请写版本、页码或相关链接。
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: 问题及建议
+      description: 请描述情况，可附校读来源。请先移除截图或附件中的个人资料。
+    validations:
+      required: true
