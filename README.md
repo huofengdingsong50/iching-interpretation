@@ -3,7 +3,7 @@
 **《周易》原文、卦图与人生读法**  
 曹雪松 著
 
-[在线阅读](https://kuyakimtrading-a11y.github.io/iching-interpretation/read.html) · [免费下载 PDF](downloads/iching-interpretation.pdf) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/iching-interpretation/issues/new/choose)
+[在线阅读](https://kuyakimtrading-a11y.github.io/iching-interpretation/read.html) · [免费下载 PDF](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.0.0/iching-interpretation.pdf) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/iching-interpretation/issues/new/choose)
 
 <img src="cover.png" width="196" alt="把日子读成一部《易》原稿首页">
 
@@ -198,7 +198,7 @@ PDF 保留原书版式、书签和页码。仓库的 Markdown 目录按页收录
 
 书末「版本与校读」讨论阮元校刻《周易注疏》等传本及注释，可同章内引文和异读说明对照。
 
-推荐引用格式：曹雪松，把日子读成一部《易》，v1.0.0，章节或 PDF 页码，https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.0.0。
+推荐引用格式：曹雪松，把日子读成一部《易》，v1.0.0，章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.0.0)。
 
 ## 作者其他著作
 
