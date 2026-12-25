@@ -1,6 +1,6 @@
 # 把日子读成一部《易》 · v1.1.0
 
-曹雪松 著 · 2026-12-25
+阿松 著 · 2026-12-25
 
 从乾到未济读完六十四卦，再读通行本《易传》十翼。书中以卦图标明爻位，将古文、白话、校读、今解与原创虚构故事分开，带读者把经传中的位置、时机和边界带回现实判断。
 
@@ -15,3 +15,8 @@
 - EPUB SHA-256：`8c9115711b01a3a8e24ddd31ae0edd7f5a0b3036422c5a7d407047a6df6b31f8`
 - 首发版本：[v1.0.0](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.0.0)
 - 版权：[作品版权声明](https://github.com/kuyakimtrading-a11y/iching-interpretation/blob/main/COPYRIGHT.md)
+---
+
+**治学理念**：补古人之未言，校旧书之未明，立新时代之子平正法。守古典之正，应时代之变，以经得起现实检验的扎实考校接续传统。
+
+本书 PDF 与 EPUB 始终完整免费下载与阅读。如愿自愿赞赏支持作者阿松，可访问[官网赞赏页](https://kuyakimtrading-a11y.github.io/iching-interpretation/index.html#donate)或查看仓库 README「赞赏作者」小节。（作者笔名阿松，定稿文本原署名曹雪松。）

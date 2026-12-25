@@ -1,13 +1,17 @@
 # 把日子读成一部《易》
 
 **《周易》原文、卦图与人生读法**  
-曹雪松 著
+阿松 著
 
 [在线阅读](https://kuyakimtrading-a11y.github.io/iching-interpretation/read.html) · [下载 PDF](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.pdf) · [下载 EPUB](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.epub) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/iching-interpretation/issues/new/choose)
 
 <img src="cover.png" width="196" alt="把日子读成一部《易》原稿首页">
 
 从乾到未济读完六十四卦，再读通行本《易传》十翼。书中以卦图标明爻位，将古文、白话、校读、今解与原创虚构故事分开，带读者把经传中的位置、时机和边界带回现实判断。
+
+> **补古人之未言，校旧书之未明——守经传之本，明时代之变。**
+>
+> 徐子平、刘伯温、万民英、沈孝瞻、任铁樵诸贤于五行义理已臻化境，后人尊古而不泥古。> 明清科举农耕之世的功名婚嫁与今日离火新时代的人事迁流，自有不同章法。治学重在守住干支卦爻的硬骨架，> 把古书未尽之义与今日生发的新问题逐条考校明白，让每一个判断都经得起现实的检验。 —— 阿松
 
 ## 创作缘起
 
@@ -204,7 +208,7 @@ EPUB 使用提示：下载 EPUB 文件后，可导入微信读书、Apple Books�
 
 书末「版本与校读」讨论阮元校刻《周易注疏》等传本及注释，可同章内引文和异读说明对照。
 
-推荐引用格式：曹雪松，把日子读成一部《易》，v1.1.0（PDF 页码与 v1.0.0 一致），章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.1.0)。
+推荐引用格式：阿松，把日子读成一部《易》，v1.1.0（PDF 页码与 v1.0.0 一致），章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.1.0)。
 
 ## 作者其他著作
 
@@ -216,12 +220,35 @@ EPUB 使用提示：下载 EPUB 文件后，可导入微信读书、Apple Books�
 
 收藏、分享官方链接，或提交有页码的勘误，都是对本书的支持。
 
+## 赞赏作者（自愿）
+
+两本书的在线阅读、PDF 定稿与 EPUB 电子书始终完整免费开放，不设任何阅读或下载门槛。若这些校读与整理对你的研习有所助益，欢迎通过下方任一方式自愿赞赏作者阿松，支持后续的考校、修订与新作写作。
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>微信支付 · 赞赏</strong><br>
+      <img src="assets/wechat.jpg" width="240" alt="阿松 微信赞赏收款码"><br>
+      <sub>微信「扫一扫」· 收款昵称：Snowpine</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>支付宝 · 赞赏</strong><br>
+      <img src="assets/alipay.jpg" width="240" alt="阿松 支付宝赞赏收款码"><br>
+      <sub>支付宝「扫一扫」· 收款昵称：**松</sub>
+    </td>
+  </tr>
+</table>
+
+电脑端请直接用手机微信或支付宝「扫一扫」；若正在手机上浏览，可长按上方收款码图片识别，或保存/截图后在对应 App 的「扫一扫」中从相册选取图片识别。赞赏金额由你随心自定，无任何固定档位。
+
+**致谢**：每一份认可与心意，作者都会认真收下。无论是一次赞赏、一次分享官方链接、一条有页码的勘误，还是安静地读完一本书，都是对原创易学研究的珍惜与支持。在此先道一声：感谢有你。
+
 ## 版权
 
-见[作品版权声明](COPYRIGHT.md)。
+作者笔名：**阿松**（定稿文本原署名曹雪松）。见[作品版权声明](COPYRIGHT.md)。
 
 ## English introduction
 
-**Reading Life through the Yijing** · Cao Xuesong
+**Reading Life through the Yijing** · A Song
 
 A Chinese-language guide to the received Zhouyi. The first part reads the 64 hexagrams in sequence and provides diagrams, the classical statements, and modern interpretations. The second part reads the Ten Wings. Textual variants, fictional stories, and exercises help readers connect the classic with questions of timing, responsibility, and judgment.
