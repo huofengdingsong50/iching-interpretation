@@ -3,7 +3,7 @@
 **《周易》原文、卦图与人生读法**  
 阿松 著
 
-[在线阅读](https://kuyakimtrading-a11y.github.io/iching-interpretation/read.html) · [下载 PDF](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.pdf) · [下载 EPUB](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.epub) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/iching-interpretation/issues/new/choose)
+[在线阅读](https://huofengdingsong50.github.io/iching-interpretation/read.html) · [下载 PDF](https://github.com/huofengdingsong50/iching-interpretation/releases/download/v1.1.0/iching-interpretation.pdf) · [下载 EPUB](https://github.com/huofengdingsong50/iching-interpretation/releases/download/v1.1.0/iching-interpretation.epub) · [书稿目录](#书稿目录) · [历史版本](https://github.com/huofengdingsong50/iching-interpretation/releases) · [反馈勘误](https://github.com/huofengdingsong50/iching-interpretation/issues/new/choose)
 
 <img src="cover.png" width="196" alt="把日子读成一部《易》原稿首页">
 
@@ -25,11 +25,11 @@
 
 ## 版本与下载
 
-当前版本 [v1.1.0](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.1.0) · 2026-12-25 · PDF 510 页 ＋ EPUB 电子书。首发版 [v1.0.0](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.0.0) 及其 [v1.0.0 PDF 下载链接](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.0.0/iching-interpretation.pdf) 继续保留可用。
+当前版本 [v1.1.0](https://github.com/huofengdingsong50/iching-interpretation/releases/tag/v1.1.0) · 2026-12-25 · PDF 510 页 ＋ EPUB 电子书。首发版 [v1.0.0](https://github.com/huofengdingsong50/iching-interpretation/releases/tag/v1.0.0) 及其 [v1.0.0 PDF 下载链接](https://github.com/huofengdingsong50/iching-interpretation/releases/download/v1.0.0/iching-interpretation.pdf) 继续保留可用。
 
-- **PDF（固定版式）**：保留原书 510 页版式、书签和页码，文件字节与 v1.0.0 完全一致（SHA-256 不变）。仓库 `downloads/iching-interpretation.pdf` 与 [Release 下载 PDF](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.pdf) 均可直接下载。
+- **PDF（固定版式）**：保留原书 510 页版式、书签和页码，文件字节与 v1.0.0 完全一致（SHA-256 不变）。仓库 `downloads/iching-interpretation.pdf` 与 [Release 下载 PDF](https://github.com/huofengdingsong50/iching-interpretation/releases/download/v1.1.0/iching-interpretation.pdf) 均可直接下载。
 - **EPUB（重排电子书，v1.1.0 新增）**：适合手机、平板和各类电子书阅读器自由缩放字号与翻页。完整收录 64 张高清原书卦图、经文与《易传》全文，古文繁简、异文与生僻字（如「遯」「夬」「脢」等）均按原书保留；附电子书封面、可折叠分级目录（完整保留 164 条原书目录）、重排九宫检索表及原书 PDF 页码对照。
-  - 下载：[GitHub Release 下载 EPUB](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.epub) · [仓库内直接下载](downloads/iching-interpretation.epub)
+  - 下载：[GitHub Release 下载 EPUB](https://github.com/huofengdingsong50/iching-interpretation/releases/download/v1.1.0/iching-interpretation.epub) · [仓库内直接下载](downloads/iching-interpretation.epub)
 
 仓库的 Markdown 目录按页收录全书原版（固定版式），由章节入口跳转阅读。PDF 与 EPUB 均完整免费，无需登录即可下载。
 
@@ -208,15 +208,15 @@ EPUB 使用提示：下载 EPUB 文件后，可导入微信读书、Apple Books�
 
 书末「版本与校读」讨论阮元校刻《周易注疏》等传本及注释，可同章内引文和异读说明对照。
 
-推荐引用格式：阿松，把日子读成一部《易》，v1.1.0（PDF 页码与 v1.0.0 一致），章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.1.0)。
+推荐引用格式：阿松，把日子读成一部《易》，v1.1.0（PDF 页码与 v1.0.0 一致），章节或 PDF 页码，[版本链接](https://github.com/huofengdingsong50/iching-interpretation/releases/tag/v1.1.0)。
 
 ## 作者其他著作
 
-[《滴天髓补充》](https://github.com/kuyakimtrading-a11y/ditiansui-supplement)。从阴阳干支、月令、调候、格局、岁运与典籍命例入手，整理作者的六维联立审盘法。理论十卷之后附月令、运柱和日时三部研习图谱，以及原札记、研究记录表和校读入口。
+[《滴天髓补充》](https://github.com/huofengdingsong50/ditiansui-supplement)。从阴阳干支、月令、调候、格局、岁运与典籍命例入手，整理作者的六维联立审盘法。理论十卷之后附月令、运柱和日时三部研习图谱，以及原札记、研究记录表和校读入口。
 
 ## 反馈与读者支持
 
-文字、图表和下载问题请提交 [Issues](https://github.com/kuyakimtrading-a11y/iching-interpretation/issues/new/choose)。书中观点和读法可到 [Discussions](https://github.com/kuyakimtrading-a11y/iching-interpretation/discussions) 交流。 请注明版本、章节和页码。欢迎用 Star 收藏作品，也可以用 Watch 订阅版本更新。
+文字、图表和下载问题请提交 [Issues](https://github.com/huofengdingsong50/iching-interpretation/issues/new/choose)。书中观点和读法可到 [Discussions](https://github.com/huofengdingsong50/iching-interpretation/discussions) 交流。 请注明版本、章节和页码。欢迎用 Star 收藏作品，也可以用 Watch 订阅版本更新。
 
 收藏、分享官方链接，或提交有页码的勘误，都是对本书的支持。
 

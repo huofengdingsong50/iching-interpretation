@@ -8,15 +8,15 @@
 
 本次提供完整 PDF（510 页，与 v1.0.0 字节完全一致）与 EPUB 电子书，以及 SHA-256 校验文件；全部完整免费阅读和下载。仓库随附可直接浏览的原版分节和书稿目录。首发 v1.0.0 版本与链接保持不变。
 
-- 下载 EPUB：https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.epub
-- 下载 PDF：https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/download/v1.1.0/iching-interpretation.pdf
-- 阅读网站：https://kuyakimtrading-a11y.github.io/iching-interpretation/read.html
+- 下载 EPUB：https://github.com/huofengdingsong50/iching-interpretation/releases/download/v1.1.0/iching-interpretation.epub
+- 下载 PDF：https://github.com/huofengdingsong50/iching-interpretation/releases/download/v1.1.0/iching-interpretation.pdf
+- 阅读网站：https://huofengdingsong50.github.io/iching-interpretation/read.html
 - PDF SHA-256：`36b8734dbc334402208e6cbeb837624da1539fc56703acd6aff8c39d15591957`
 - EPUB SHA-256：`8c9115711b01a3a8e24ddd31ae0edd7f5a0b3036422c5a7d407047a6df6b31f8`
-- 首发版本：[v1.0.0](https://github.com/kuyakimtrading-a11y/iching-interpretation/releases/tag/v1.0.0)
-- 版权：[作品版权声明](https://github.com/kuyakimtrading-a11y/iching-interpretation/blob/main/COPYRIGHT.md)
+- 首发版本：[v1.0.0](https://github.com/huofengdingsong50/iching-interpretation/releases/tag/v1.0.0)
+- 版权：[作品版权声明](https://github.com/huofengdingsong50/iching-interpretation/blob/main/COPYRIGHT.md)
 ---
 
 **治学理念**：补古人之未言，校旧书之未明，立新时代之子平正法。守古典之正，应时代之变，以经得起现实检验的扎实考校接续传统。
 
-本书 PDF 与 EPUB 始终完整免费下载与阅读。如愿自愿赞赏支持作者阿松，可访问[官网赞赏页](https://kuyakimtrading-a11y.github.io/iching-interpretation/index.html#donate)或查看仓库 README「赞赏作者」小节。（作者笔名阿松，定稿文本原署名曹雪松。）
+本书 PDF 与 EPUB 始终完整免费下载与阅读。如愿自愿赞赏支持作者阿松，可访问[官网赞赏页](https://huofengdingsong50.github.io/iching-interpretation/index.html#donate)或查看仓库 README「赞赏作者」小节。（作者笔名阿松，定稿文本原署名曹雪松。）
